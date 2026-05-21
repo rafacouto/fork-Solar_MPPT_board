@@ -59,6 +59,9 @@ https://github.com/aindustriosa/Solar_MPPT_board/wiki
 
 ### NOTA: A PCB do INA219 debe ser modificada para poder medir corrente no rango que entrega o panel. Recoméndase sustituir a resisntencia de Shunt orixinal de 0R1 por unha de 0R025.
 
+### NOTA: Se tes o hardware proporcionado pola organizacion da RegataSolar2026, tes que ter en conta que localizouse un bug no porto A0 do Arduino que impide o funcionamento correcto. 
+O link para correxir o bug atópase na seguinte ligazón: [RegataSolar2026](RegataSolar2026.md)
+
 
 # Software
 
