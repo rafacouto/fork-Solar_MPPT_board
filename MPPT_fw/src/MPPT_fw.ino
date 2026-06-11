@@ -1,5 +1,4 @@
 #include <Streaming.h> //para la salida de print y endl http://arduiniana.org/libraries/streaming/
-#include <EEPROM.h>
 #include "esc.h"
 #include "Ticker.h"
 #include "current.h"
@@ -102,11 +101,9 @@ void setup() {
 
 void loop() {
   unsigned long rcT[4];
-  unsigned int rcN;
 
   if(rcChange){
     cli();
-    rcN=rcChange;
     rcChange =0; //borramos la flag de nuevos cambios
     //leemos los registros de tiempos d cada puerto
     rcT[0] = rcTimes[0];
