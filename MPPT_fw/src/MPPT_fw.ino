@@ -14,7 +14,7 @@ bool DEBUG = true;
 //-------------------P&O SETTINGS--------------
 Ticker PO_timer;
 
-#define PO_ENABLE_SPEED 30
+#define PO_ENABLE_SPEED 50
 #define PO_TIMER 150
 #define PO_STEP 1
 #define po_samples 10
@@ -112,7 +112,7 @@ void loop() {
     rcT[3] = rcTimes[3];
     sei();
 
-    speed = map(rcT[0],1000,2000,0,100);
+    speed = map(rcT[1],1000,2000,0,100);
     //speed = speed/sensibilidad;
 
     if(speed >100){
